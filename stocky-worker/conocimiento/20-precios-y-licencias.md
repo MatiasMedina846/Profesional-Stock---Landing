@@ -10,9 +10,9 @@
 
 | Plan | Computadoras | Precio |
 |---|---|---|
-| Básico | 1 | $129.000 |
-| Negocio | hasta 3 | $299.000 (incluye ayuda para instalarlo en cada equipo) |
-| Empresarial | hasta 10 | $499.000 (incluye puesta en marcha acompañada) |
+| Básico | 1 | $150.000 |
+| Negocio | hasta 3 | $400.000 (incluye ayuda para instalarlo en cada equipo) |
+| Empresarial | hasta 10 | $1.200.000 (incluye puesta en marcha acompañada) |
 | A medida | más de 10 | se consulta con el equipo |
 
 - Todos los planes incluyen el **sistema completo**, la **licencia para siempre** y **3 meses de actualizaciones y soporte** desde su habilitación.
@@ -22,7 +22,7 @@
 
 ## Cómo recomendar un plan
 
-Preguntá cuántas computadoras van a usar el sistema (cajas, depósito, oficina). 1 → Básico. 2 o 3 → Negocio (sale menos de $100.000 por equipo). 4 a 10 → Empresarial (menos de $50.000 por equipo). Más de 10 → plan a medida.
+Preguntá cuántas computadoras van a usar el sistema (cajas, depósito, oficina). 1 → Básico. 2 o 3 → Negocio (sale unos $133.000 por equipo). 4 a 10 → Empresarial ($120.000 por equipo). Más de 10 → plan a medida.
 
 ## Cómo se compra
 
