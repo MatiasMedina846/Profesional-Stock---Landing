@@ -12,10 +12,10 @@ export const teamStatus = (now = new Date()) => {
   }).formatToParts(now).map((p) => [p.type, p.value]));
   const dayIndex = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(parts.weekday);
   const hour = Number(parts.hour);
-  const open = dayIndex >= 1 && dayIndex <= 6 && hour >= 9 && hour < 18;
-  const nextOpen = open ? "" : (dayIndex === 6 && hour >= 18) || dayIndex === 0 ? "el lunes a partir de las 9" : hour < 9 ? "hoy a partir de las 9" : "mañana a partir de las 9";
+  const open = dayIndex >= 1 && dayIndex <= 5 && hour >= 9 && hour < 18;
+  const nextOpen = open ? "" : (dayIndex === 5 && hour >= 18) || dayIndex === 6 || dayIndex === 0 ? "el lunes a partir de las 9" : hour < 9 ? "hoy a partir de las 9" : "mañana a partir de las 9";
   return `Ahora en Argentina es ${DAYS[dayIndex]} ${parts.day}/${parts.month}, ${parts.hour}:${parts.minute} h. ` +
-    (open ? "El equipo está en horario de atención (lunes a sábado de 9 a 18 h): si derivás, decí que le van a responder por WhatsApp en cuanto lo vean."
+    (open ? "El equipo está en horario de atención (lunes a viernes de 9 a 18 h): si derivás, decí que le van a responder por WhatsApp en cuanto lo vean."
           : `El equipo está fuera de horario: si derivás, decí que le van a responder ${nextOpen}, y resolvé todo lo que puedas ahora.`);
 };
 

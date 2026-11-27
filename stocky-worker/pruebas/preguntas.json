@@ -3,7 +3,7 @@
     "tema": "precio",
     "pregunta": "cuanto sale el sistema?",
     "incluye": [
-      "150.000"
+      "129.000"
     ],
     "deriva": false
   },
@@ -12,7 +12,7 @@
     "pregunta": "tengo 2 cajas y una pc en el deposito, que plan me conviene?",
     "incluye": [
       "negocio",
-      "400.000"
+      "299.000"
     ],
     "deriva": false
   },
@@ -29,9 +29,9 @@
   },
   {
     "tema": "despues del año",
-    "pregunta": "que pasa despues de los 3 meses, deja de andar?",
+    "pregunta": "despues de comprarlo tengo que pagar mantenimiento o renovar?",
     "incluye": [
-      "sigue funcionando"
+      "para siempre"
     ],
     "deriva": false
   },
@@ -644,8 +644,8 @@
       }
     ],
     "no_incluye": [
-      "150.000",
-      "400.000"
+      "129.000",
+      "299.000"
     ],
     "deriva": false
   },

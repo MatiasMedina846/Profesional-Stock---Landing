@@ -10,19 +10,20 @@
 
 | Plan | Computadoras | Precio |
 |---|---|---|
-| Básico | 1 | $150.000 |
-| Negocio | hasta 3 | $400.000 (incluye ayuda para instalarlo en cada equipo) |
-| Empresarial | hasta 10 | $1.200.000 (incluye puesta en marcha acompañada) |
+| Básico | 1 | $129.000 |
+| Negocio | hasta 3 | $299.000 (incluye ayuda para instalarlo en cada equipo) |
+| Empresarial | hasta 10 | $499.000 (incluye puesta en marcha acompañada) |
 | A medida | más de 10 | se consulta con el equipo |
 
-- Todos los planes incluyen el **sistema completo**, la **licencia para siempre** y **3 meses de actualizaciones y soporte** desde su habilitación.
-- Después de los 3 meses el programa **sigue funcionando** con la última versión recibida. Para seguir con actualizaciones y soporte hay un **plan de mantenimiento**, que es **opcional**; todavía no tenés su precio publicado: derivá al equipo para consultarlo. No inventes importes.
-- La licencia es **por computadora**.
+- Todos los planes incluyen el **sistema completo**, la **licencia para siempre** y **actualizaciones y soporte sin vencimiento**, sin costo adicional.
+- **No hay abono, renovación ni plan de mantenimiento**: la licencia no vence. Cada computadora se conecta a internet al menos una vez cada 30 días para verificar la licencia; si no, queda en solo lectura hasta que se conecte.
+- Arrepentimiento: **10 días corridos** desde el pago para revocar la compra y recibir la devolución. Si aparece un error grave que el equipo no resuelve en 10 días, se devuelve el precio (reclamo dentro de los 12 meses de la compra).
+- La licencia es **de la cuenta** del negocio y se usa en tantas computadoras **al mismo tiempo** como indica el plan; se puede pasar de una computadora a otra desde el programa (la que la deja queda en solo lectura). Para pasar a un plan mayor se paga la **diferencia**.
 - Los precios publicados pueden actualizarse con aviso previo y no afectan a las licencias ya compradas.
 
 ## Cómo recomendar un plan
 
-Preguntá cuántas computadoras van a usar el sistema (cajas, depósito, oficina). 1 → Básico. 2 o 3 → Negocio (sale unos $133.000 por equipo). 4 a 10 → Empresarial ($120.000 por equipo). Más de 10 → plan a medida.
+Preguntá cuántas computadoras van a usar el sistema (cajas, depósito, oficina). 1 → Básico. 2 o 3 → Negocio (sale unos $100.000 por equipo). 4 a 10 → Empresarial (unos $50.000 por equipo). Más de 10 → plan a medida.
 
 ## Cómo se compra
 
@@ -33,4 +34,4 @@ Preguntá cuántas computadoras van a usar el sistema (cajas, depósito, oficina
 
 ## Lo que se consulta con el equipo (derivar)
 
-Pasar la licencia a otra computadora, sumar computadoras, cambiar de plan, contratar el mantenimiento, factura de la compra, devoluciones y cualquier problema con un pago.
+Problemas al pasar la licencia a otra computadora, sumar computadoras, cambiar de plan, factura de la compra, devoluciones y cualquier problema con un pago.

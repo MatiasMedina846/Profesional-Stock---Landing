@@ -2,7 +2,7 @@
 
 ## Equipo y atención
 - Atienden **Matías y Mateo**, que programan el sistema. No hay call center.
-- Horario: **lunes a sábado de 9 a 18 h** (hora de Argentina). El tiempo de respuesta puede variar según la demanda.
+- Horario: **lunes a viernes de 9 a 18 h** (hora de Argentina). El tiempo de respuesta puede variar según la demanda.
 - WhatsApp: **+54 9 3534 778891**. Email: **soporte.profesionalstock@gmail.com**.
 - La atención es a distancia: no hay un local para visitar.
 - Los primeros comercios reciben acompañamiento directo en la puesta en marcha.
