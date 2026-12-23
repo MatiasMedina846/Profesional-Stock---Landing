@@ -24,7 +24,7 @@ Sitio de **Profesional Stock**, un sistema de ventas, stock y caja que funciona 
 
 ## Notes
 
-- The Windows installer (`ProfesionalStock-3.0.51.exe`) is currently served from this repository. A good next step is to publish it as a GitHub Release so the repository stays light.
+- The Windows installer is served from GitHub Releases: every download button points to `releases/latest/download/ProfesionalStock.exe`, so publishing a release updates the site. Each release must include that file name.
 
 ---
 Author: [Matias Medina](https://github.com/MatiasMedina846) · [LinkedIn](https://www.linkedin.com/in/matias-medina-german/)
